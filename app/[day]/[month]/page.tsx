@@ -1,5 +1,6 @@
 import Reader from '@/components/reader';
 import data from '../../data/data.json';
+import ErrorPage from '@/components/error-page';
 
 export default async function Daily({
   params,
@@ -12,7 +13,7 @@ export default async function Daily({
 
   if(!currentQuote) {
     return (
-      <p>Error Page</p>
+      <ErrorPage />
     )
   }
 

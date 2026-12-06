@@ -3,6 +3,7 @@ import { format } from 'date-fns';
 
 import data from '../data/data.json';
 import Reader from "@/components/reader";
+import ErrorPage from "@/components/error-page";
 
 export default async function Today() {
 
@@ -14,7 +15,7 @@ export default async function Today() {
 
   if(!currentQuote) {
     return (
-      <p>ERROR loading data</p>
+     <ErrorPage />
     )
   }
 
